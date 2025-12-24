@@ -1,0 +1,1 @@
+Copyright (c) 2025 Artificial Intelligence Laboratory, Telkom University. All rights reserved. This code is the property of AI Lab and may only be accessed, used, or modified by authorized members. No part of this repository may be copied, redistributed, or used outside the AI Lab without prior permission.
